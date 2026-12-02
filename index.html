@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Arte &amp; Tecnologia · Criamos. Compartilhamos. Orientamos.</title>
+  <meta name="description" content="Portal de projetos, consultorias, palestras e oficinas que integram arte, conhecimento e inovação tecnológica.">
+  <meta name="theme-color" content="#07080c">
+  <meta property="og:title" content="Arte & Tecnologia">
+  <meta property="og:description" content="Criamos. Compartilhamos. Orientamos. Projetos, consultorias, palestras e oficinas que integram arte e tecnologia.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/projetos/holograma/mapa.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <div class="progresso" aria-hidden="true"><span></span></div>
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="ruido" aria-hidden="true"></div>
+
+  <header class="topo">
+    <a class="marca" href="#inicio" aria-label="Arte & Tecnologia, voltar ao início">
+      <span class="marca__a">a</span><span class="marca__e">&amp;</span><span class="marca__t">t</span>
+    </a>
+    <nav class="menu" id="menu" aria-label="Seções">
+      <a href="#apresentacao" data-n="01">Apresentação</a>
+      <a href="#servicos" data-n="02">Serviços</a>
+      <a href="#equipe" data-n="03">Equipe</a>
+      <a href="#projetos" data-n="04">Projetos</a>
+      <a href="#experiencias" data-n="05">RPG</a>
+      <a href="#contato" data-n="06">Contato</a>
+    </nav>
+    <a class="botao botao--mini" href="#contato" data-cta="reuniao">Agendar reunião</a>
+    <button class="hamburguer" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main id="conteudo">
+    <!-- 0 · Abertura -->
+    <section class="abertura" id="inicio" aria-labelledby="titulo-site">
+      <canvas class="abertura__campo" aria-hidden="true"></canvas>
+      <div class="abertura__texto">
+        <p class="rotulo">portal de projetos, serviços e experiências</p>
+        <h1 id="titulo-site" class="abertura__titulo">
+          <span class="palavra palavra--arte">arte</span>
+          <span class="palavra palavra--amp" aria-hidden="true">&amp;</span>
+          <span class="sr">e</span>
+          <span class="palavra palavra--tec">tecnologia</span>
+        </h1>
+        <p class="abertura__lema">
+          <span>Criamos.</span> <span>Compartilhamos.</span> <span>Orientamos.</span>
+        </p>
+      </div>
+      <a class="destaque-chip" href="#projetos">
+        <span class="destaque-chip__ponto"></span>
+        <span><small>Projeto 01</small> Holograma Naves do Conhecimento</span>
+        <span class="seta" aria-hidden="true">→</span>
+      </a>
+      <p class="abertura__dica" aria-hidden="true">toque ou passe o cursor · role para descobrir</p>
+    </section>
+
+    <!-- 1 · Apresentação -->
+    <section class="secao apresentacao" id="apresentacao" aria-labelledby="t-apresentacao">
+      <header class="secao__cab">
+        <span class="secao__num">01</span>
+        <h2 id="t-apresentacao" class="secao__titulo">Apresentação</h2>
+      </header>
+      <p class="manifesto revelar" data-acender>
+        Acreditamos que <em>tecnologia</em> também é linguagem artística, e que <em>arte</em> é uma forma de
+        entender e inventar tecnologia. Trabalhamos no ponto em que o <em>físico</em> encontra o
+        <em>digital</em>: hologramas que obedecem à voz, jogos que ensinam a programar, oficinas em que
+        a gente aprende fazendo.
+      </p>
+      <ol class="dimensoes">
+        <li class="dimensao revelar">
+          <a href="#projetos">
+            <span class="dimensao__verbo">Criamos</span>
+            <span class="dimensao__texto">projetos, experiências e soluções que integram arte e tecnologia.</span>
+            <span class="seta" aria-hidden="true">↘</span>
+          </a>
+        </li>
+        <li class="dimensao revelar">
+          <a href="#servico-palestras">
+            <span class="dimensao__verbo">Compartilhamos</span>
+            <span class="dimensao__texto">conhecimento por meio de palestras e oficinas.</span>
+            <span class="seta" aria-hidden="true">↘</span>
+          </a>
+        </li>
+        <li class="dimensao revelar">
+          <a href="#servico-consultorias">
+            <span class="dimensao__verbo">Orientamos</span>
+            <span class="dimensao__texto">instituições e organizações com consultorias especializadas.</span>
+            <span class="seta" aria-hidden="true">↘</span>
+          </a>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 2 · Serviços -->
+    <section class="secao servicos" id="servicos" aria-labelledby="t-servicos">
+      <header class="secao__cab">
+        <span class="secao__num">02</span>
+        <h2 id="t-servicos" class="secao__titulo">Serviços</h2>
+        <p class="secao__intro">Três formas de trabalhar com a gente. Cada uma desenhada sob medida para o seu contexto.</p>
+      </header>
+      <div class="servicos__lista" data-render="servicos"></div>
+
+      <div class="contratar revelar">
+        <div class="contratar__texto">
+          <h3>Como contratar</h3>
+          <p>
+            Não temos tabela de preços nem pacotes prontos. Cada proposta considera as necessidades, os
+            objetivos, a duração e a complexidade da sua demanda, e os valores são conversados numa
+            reunião remota.
+          </p>
+        </div>
+        <ol class="passos">
+          <li><span>01</span>Você conta o que precisa</li>
+          <li><span>02</span>Reunião remota para entender a demanda</li>
+          <li><span>03</span>Proposta e valores sob medida</li>
+        </ol>
+        <a class="botao botao--cheio magnetico" href="#contato" data-cta="reuniao">Agendar uma reunião remota</a>
+      </div>
+    </section>
+
+    <!-- 3 · Equipe -->
+    <section class="secao equipe" id="equipe" aria-labelledby="t-equipe">
+      <header class="secao__cab">
+        <span class="secao__num">03</span>
+        <h2 id="t-equipe" class="secao__titulo">Equipe</h2>
+        <p class="secao__intro">Quem conduz hoje as iniciativas de Arte &amp; Tecnologia.</p>
+      </header>
+      <div class="equipe__palco" data-render="equipe"></div>
+      <p class="equipe__convite revelar">
+        Esta constelação está em expansão. <a href="#contato" data-cta="parceria">Quer colaborar com a gente?</a>
+      </p>
+    </section>
+
+    <!-- 4 · Projetos -->
+    <section class="secao projetos" id="projetos" aria-labelledby="t-projetos">
+      <header class="secao__cab">
+        <span class="secao__num">04</span>
+        <h2 id="t-projetos" class="secao__titulo">Projetos</h2>
+        <p class="secao__intro">Soluções que criamos. Cada uma segue no seu próprio endereço, e aqui você conhece e acessa todas.</p>
+      </header>
+      <div data-render="projetos"></div>
+    </section>
+
+    <!-- 5 · Experiências em desenvolvimento -->
+    <section class="secao rpg" id="experiencias" aria-labelledby="t-rpg">
+      <header class="secao__cab">
+        <span class="secao__num">05</span>
+        <h2 id="t-rpg" class="secao__titulo">Experiências em desenvolvimento</h2>
+      </header>
+      <div data-render="rpg"></div>
+    </section>
+
+    <!-- 6 · Contato -->
+    <section class="secao contato" id="contato" aria-labelledby="t-contato">
+      <header class="secao__cab">
+        <span class="secao__num">06</span>
+        <h2 id="t-contato" class="secao__titulo">Contato</h2>
+      </header>
+      <div class="contato__grade">
+        <div class="contato__chamada revelar">
+          <p class="contato__grande">Vamos <em>criar</em> algo juntos?</p>
+          <p>
+            Conte sua ideia ou necessidade. A gente responde para marcar uma reunião remota, entender
+            o contexto e montar uma proposta sob medida.
+          </p>
+          <div class="contato__canais" data-render="canais"></div>
+        </div>
+        <form class="formulario revelar" id="formulario" novalidate>
+          <label class="campo">
+            <span>Seu nome</span>
+            <input name="nome" autocomplete="name" required>
+          </label>
+          <label class="campo">
+            <span>Instituição ou empresa <small>(opcional)</small></span>
+            <input name="instituicao" autocomplete="organization">
+          </label>
+          <fieldset class="campo campo--opcoes">
+            <legend>Tenho interesse em</legend>
+            <div class="opcoes" data-render="interesses"></div>
+          </fieldset>
+          <label class="campo">
+            <span>Conte um pouco sobre a demanda</span>
+            <textarea name="mensagem" rows="4" required placeholder="Público, objetivos, datas, duração..."></textarea>
+          </label>
+          <button class="botao botao--cheio magnetico" type="submit">Enviar e pedir reunião</button>
+          <div class="formulario__retorno" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p class="rodape__lema">Criamos. Compartilhamos. Orientamos.</p>
+    <p>Arte &amp; Tecnologia · <span data-ano></span></p>
+    <a href="#inicio" class="rodape__topo">voltar ao início ↑</a>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
