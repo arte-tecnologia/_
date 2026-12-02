@@ -34,9 +34,9 @@ preciso mexer em HTML ou CSS para:
   `foco` ajusta o enquadramento da foto (ex.: `'50% 30%'`), sem alterar a imagem.
 - **Novo personagem do RPG:** adicione um item em `rpg.personagens`.
 
-## Canal de contato (preencher)
+## Canal de contato
 
-Em `js/dados.js`, no bloco `contato`, preencha pelo menos um campo:
+Hoje o contato é feito pelo LinkedIn da equipe. Para usar outro canal, preencha em `js/dados.js`, no bloco `contato`, pelo menos um campo:
 
 ```js
 export const contato = {
@@ -49,7 +49,7 @@ export const contato = {
 - Com **agenda**, o botão "Agendar reunião" abre o link direto.
 - Com **WhatsApp**, o formulário abre a conversa com a mensagem pronta.
 - Com **e-mail**, o formulário abre o programa de e-mail com assunto e mensagem prontos.
-- **Sem nenhum canal**, o formulário copia a mensagem e oferece o LinkedIn da equipe.
+- **Sem nenhum desses (padrão atual)**, o formulário copia a mensagem e oferece o LinkedIn da equipe.
 
 ## Rodar no computador
 

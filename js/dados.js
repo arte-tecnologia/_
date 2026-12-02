@@ -16,11 +16,11 @@ export const site = {
 
 /* --------------------------------------------------------------------------
    CONTATO
-   ⚠️ PREENCHER: nenhum canal oficial foi definido ainda.
-   Basta preencher UM dos campos abaixo (ou mais) e todos os botões do site
-   passam a usá-lo automaticamente. Ordem de preferência: agenda → WhatsApp → e-mail.
-   Enquanto estiverem vazios, os botões levam ao formulário de contato, que
-   então oferece os perfis do LinkedIn da equipe.
+   Canal atual: o LinkedIn de cada profissional (lista `equipe`).
+   Com os campos abaixo vazios, os botões levam ao formulário de contato, que
+   monta a mensagem, copia e oferece os perfis do LinkedIn da equipe.
+   Se um dia quiserem outro canal, basta preencher UM dos campos e todos os
+   botões passam a usá-lo. Ordem de preferência: agenda → WhatsApp → e-mail.
    -------------------------------------------------------------------------- */
 export const contato = {
   // Link de agendamento de reunião remota (Calendly, Google Agenda, Cal.com...)
