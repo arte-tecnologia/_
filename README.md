@@ -20,7 +20,7 @@ exemplo, segue em [Projetos-EBAT/holograma-naves](https://github.com/Projetos-EB
 | 3 | Equipe | Marina Micas Jardim e Iara Magalhães B. Bartalini, com fotos originais e LinkedIn |
 | 4 | Projetos | Holograma Naves em destaque, com simulação da transição em cacos de luz, e espaço para os próximos |
 | 5 | Experiências em desenvolvimento | RPG das Linguagens de Programação: cartas dos personagens e uma prévia de batalha |
-| 6 | Contato | Formulário que monta a mensagem e envia pelo canal configurado |
+| 6 | Contato | Botões para o LinkedIn de cada profissional |
 
 ## Como atualizar o conteúdo
 
@@ -29,7 +29,7 @@ preciso mexer em HTML ou CSS para:
 
 - **Novo projeto:** copie o modelo comentado no fim da lista `projetos`, preencha e coloque as imagens em
   `assets/projetos/<id-do-projeto>/`. O projeto com `destaque: true` ganha a vitrine principal; os demais viram cartões.
-- **Novo serviço:** adicione um item em `servicos`. O botão do serviço já leva ao formulário com o interesse marcado.
+- **Novo serviço:** adicione um item em `servicos`. O botão do serviço já leva à seção de contato.
 - **Nova pessoa na equipe:** coloque a foto original em `assets/equipe/` e adicione um item em `equipe`. O campo
   `foco` ajusta o enquadramento da foto (ex.: `'50% 30%'`), sem alterar a imagem.
 - **Novo personagem do RPG:** adicione um item em `rpg.personagens`.
@@ -47,9 +47,8 @@ export const contato = {
 ```
 
 - Com **agenda**, o botão "Agendar reunião" abre o link direto.
-- Com **WhatsApp**, o formulário abre a conversa com a mensagem pronta.
-- Com **e-mail**, o formulário abre o programa de e-mail com assunto e mensagem prontos.
-- **Sem nenhum desses (padrão atual)**, o formulário copia a mensagem e oferece o LinkedIn da equipe.
+- Com **WhatsApp** ou **e-mail**, a seção de contato mostra esses canais.
+- **Sem nenhum desses (padrão atual)**, a seção de contato mostra o LinkedIn de cada profissional.
 
 ## Rodar no computador
 
@@ -71,7 +70,7 @@ Não há etapa de build. Em **Settings → Pages → Build and deployment**, esc
 index.html            estrutura das seções
 css/estilo.css        identidade visual, layout responsivo e animações
 js/dados.js           TODO o conteúdo (editar aqui)
-js/app.js             monta as seções e liga as interações (menu, CTAs, formulário, cartas)
+js/app.js             monta as seções e liga as interações (menu, CTAs, cartas)
 js/campo.js           partículas da abertura (canvas)
 js/holograma.js       simulação da transição em cacos do Holograma Naves
 assets/equipe/        fotografias originais da equipe

@@ -207,23 +207,6 @@ function renderRpg(el) {
     </div>`;
 }
 
-const interesses = [
-  { id: 'consultorias', rotulo: 'Consultoria' },
-  { id: 'palestras', rotulo: 'Palestra' },
-  { id: 'oficinas', rotulo: 'Oficina' },
-  { id: 'reuniao', rotulo: 'Reunião remota' },
-  { id: 'projeto', rotulo: 'Projeto' },
-  { id: 'parceria', rotulo: 'Parceria' },
-];
-
-function renderInteresses(el) {
-  el.innerHTML = interesses
-    .map(
-      (o) => `<label class="opcao"><input type="checkbox" name="interesse" value="${esc(o.id)}"><span>${esc(o.rotulo)}</span></label>`
-    )
-    .join('');
-}
-
 const temCanal = () => Boolean(contato.agenda || contato.whatsapp || contato.email);
 
 function renderCanais(el) {
@@ -252,48 +235,8 @@ function ligarCtas() {
     }
     e.preventDefault();
     fecharMenu();
-    $$('#formulario input[name="interesse"]').forEach((c) => (c.checked = c.value === tipo));
     $('#contato').scrollIntoView({ behavior: movimentoReduzido ? 'auto' : 'smooth' });
-    setTimeout(() => $('#formulario input[name="nome"]').focus({ preventScroll: true }), movimentoReduzido ? 0 : 700);
-  });
-}
-
-function ligarFormulario() {
-  const f = $('#formulario');
-  const ret = $('.formulario__retorno', f);
-  f.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const d = new FormData(f);
-    const nome = (d.get('nome') || '').trim();
-    const msg = (d.get('mensagem') || '').trim();
-    f.classList.add('tentou');
-    if (!nome || !msg) {
-      ret.textContent = 'Preencha seu nome e conte um pouco sobre a demanda.';
-      (!nome ? f.nome : f.mensagem).focus();
-      return;
-    }
-    const inter = d.getAll('interesse').map((v) => interesses.find((o) => o.id === v)?.rotulo).filter(Boolean);
-    const texto =
-      `Olá! Sou ${nome}${d.get('instituicao') ? ` (${d.get('instituicao').trim()})` : ''}.\n` +
-      (inter.length ? `Tenho interesse em: ${inter.join(', ')}.\n` : '') +
-      `\n${msg}\n\nGostaria de agendar uma reunião remota para conversarmos.`;
-
-    if (contato.whatsapp) {
-      window.open(`https://wa.me/${contato.whatsapp}?text=${encodeURIComponent(texto)}`, '_blank', 'noopener');
-      ret.textContent = 'Abrimos o WhatsApp com a sua mensagem pronta.';
-    } else if (contato.email) {
-      const assunto = `Arte & Tecnologia · ${inter.join(', ') || 'Contato'}`;
-      location.href = `mailto:${contato.email}?subject=${encodeURIComponent(assunto)}&body=${encodeURIComponent(texto)}`;
-      ret.textContent = 'Abrimos o seu e-mail com a mensagem pronta.';
-    } else {
-      // Nenhum canal configurado ainda (ver js/dados.js): copia a mensagem e oferece o LinkedIn.
-      navigator.clipboard?.writeText(texto).catch(() => {});
-      ret.innerHTML =
-        'Mensagem copiada. Cole numa conversa com a equipe pelo LinkedIn: ' +
-        equipe.map((p) => `<a href="${esc(p.linkedin)}" target="_blank" rel="noopener">${esc(p.nome.split(' ')[0])}</a>`).join(' ou ') +
-        '.';
-    }
-    if (contato.agenda) ret.innerHTML += ` <a href="${esc(contato.agenda)}" target="_blank" rel="noopener">Ou escolha já um horário ↗</a>`;
+    setTimeout(() => $('.contato__canais a')?.focus({ preventScroll: true }), movimentoReduzido ? 0 : 700);
   });
 }
 
@@ -469,7 +412,6 @@ const alvos = {
   equipe: renderEquipe,
   projetos: renderProjetos,
   rpg: renderRpg,
-  interesses: renderInteresses,
   canais: renderCanais,
 };
 $$('[data-render]').forEach((el) => alvos[el.dataset.render]?.(el));
@@ -481,7 +423,6 @@ ligarMenu();
 ligarRolagem();
 ligarRevelar();
 ligarCtas();
-ligarFormulario();
 ligarCursor();
 ligarMagneticos();
 ligarInclinacao();

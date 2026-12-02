@@ -17,8 +17,8 @@ export const site = {
 /* --------------------------------------------------------------------------
    CONTATO
    Canal atual: o LinkedIn de cada profissional (lista `equipe`).
-   Com os campos abaixo vazios, os botões levam ao formulário de contato, que
-   monta a mensagem, copia e oferece os perfis do LinkedIn da equipe.
+   Com os campos abaixo vazios, a seção de contato mostra o LinkedIn de cada
+   profissional e os botões do site levam até ela.
    Se um dia quiserem outro canal, basta preencher UM dos campos e todos os
    botões passam a usá-lo. Ordem de preferência: agenda → WhatsApp → e-mail.
    -------------------------------------------------------------------------- */

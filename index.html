@@ -6,10 +6,20 @@
   <title>Arte &amp; Tecnologia · Criamos. Compartilhamos. Orientamos.</title>
   <meta name="description" content="Portal de projetos, consultorias, palestras e oficinas que integram arte, conhecimento e inovação tecnológica.">
   <meta name="theme-color" content="#07080c">
+  <link rel="canonical" href="https://arte-tecnologia.github.io/_/">
   <meta property="og:title" content="Arte & Tecnologia">
   <meta property="og:description" content="Criamos. Compartilhamos. Orientamos. Projetos, consultorias, palestras e oficinas que integram arte e tecnologia.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/projetos/holograma/mapa.jpg">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://arte-tecnologia.github.io/_/">
+  <meta property="og:image" content="https://arte-tecnologia.github.io/_/assets/thumbnail.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Arte & Tecnologia: um & feito de partículas de luz. Criamos. Compartilhamos. Orientamos.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Arte & Tecnologia">
+  <meta name="twitter:description" content="Criamos. Compartilhamos. Orientamos. Projetos, consultorias, palestras e oficinas que integram arte e tecnologia.">
+  <meta name="twitter:image" content="https://arte-tecnologia.github.io/_/assets/thumbnail.jpg">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -170,31 +180,11 @@
         <div class="contato__chamada revelar">
           <p class="contato__grande">Vamos <em>criar</em> algo juntos?</p>
           <p>
-            Conte sua ideia ou necessidade. A gente responde para marcar uma reunião remota, entender
-            o contexto e montar uma proposta sob medida.
+            Conte sua ideia ou necessidade pelo LinkedIn. A gente responde para marcar uma reunião remota,
+            entender o contexto e montar uma proposta sob medida.
           </p>
-          <div class="contato__canais" data-render="canais"></div>
         </div>
-        <form class="formulario revelar" id="formulario" novalidate>
-          <label class="campo">
-            <span>Seu nome</span>
-            <input name="nome" autocomplete="name" required>
-          </label>
-          <label class="campo">
-            <span>Instituição ou empresa <small>(opcional)</small></span>
-            <input name="instituicao" autocomplete="organization">
-          </label>
-          <fieldset class="campo campo--opcoes">
-            <legend>Tenho interesse em</legend>
-            <div class="opcoes" data-render="interesses"></div>
-          </fieldset>
-          <label class="campo">
-            <span>Conte um pouco sobre a demanda</span>
-            <textarea name="mensagem" rows="4" required placeholder="Público, objetivos, datas, duração..."></textarea>
-          </label>
-          <button class="botao botao--cheio magnetico" type="submit">Enviar e pedir reunião</button>
-          <div class="formulario__retorno" role="status" aria-live="polite"></div>
-        </form>
+        <div class="contato__canais revelar" data-render="canais"></div>
       </div>
     </section>
   </main>
