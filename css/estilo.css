@@ -273,6 +273,7 @@ a:hover .seta, button:hover .seta { transform: translate(4px, 0); }
 .pessoa { margin: 0; grid-column: span 5; position: relative; }
 .pessoa:nth-child(odd) { grid-column: 1 / span 5; }
 .pessoa:nth-child(even) { grid-column: 7 / span 5; margin-top: clamp(80px, 16vw, 220px); }
+.pessoa:only-child { grid-column: 4 / span 6; }
 .pessoa:nth-child(n + 3) { margin-top: clamp(40px, 6vw, 80px); }
 .pessoa__link {
   --rx: 0deg; --ry: 0deg;
@@ -343,6 +344,8 @@ a:hover .seta, button:hover .seta { transform: translate(4px, 0); }
 @media (max-width: 500px) { .vitrine__func { grid-template-columns: 1fr; } }
 .etiquetas { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 26px; padding: 0; }
 .etiquetas li { font: 400 12px var(--mono); padding: 5px 10px; border-radius: 999px; border: 1px solid var(--linha); color: var(--texto-2); }
+.vitrine__creditos { margin: 0 0 22px; font-size: 14px; color: var(--texto-2); }
+.vitrine__creditos span { font: 500 12px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ambar); }
 .vitrine__acoes { display: flex; flex-wrap: wrap; gap: 12px; }
 
 /* palco holográfico (efeito Pepper's ghost) */
