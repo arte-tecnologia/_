@@ -9,7 +9,7 @@
 
 export const site = {
   nome: 'Arte & Tecnologia',
-  assinatura: 'Criamos. Compartilhamos. Orientamos.',
+  assinatura: 'Crio. Compartilho. Oriento.',
   descricao:
     'Projetos, experiências e formações que integram arte, conhecimento e inovação tecnológica.',
 };
@@ -33,14 +33,14 @@ export const contato = {
 
 /* --------------------------------------------------------------------------
    SERVIÇOS
-   `dimensao` liga o serviço a uma das três frentes: Criamos, Compartilhamos, Orientamos.
+   `dimensao` liga o serviço a uma das três frentes: Crio, Compartilho, Oriento.
    Sem preços: a contratação é sempre personalizada, em reunião remota.
    -------------------------------------------------------------------------- */
 export const servicos = [
   {
     id: 'consultorias',
     titulo: 'Consultorias',
-    dimensao: 'Orientamos',
+    dimensao: 'Oriento',
     resumo:
       'Orientação estratégica e técnica para instituições, empresas, organizações e projetos que querem explorar a integração entre arte e tecnologia.',
     itens: [
@@ -55,7 +55,7 @@ export const servicos = [
   {
     id: 'palestras',
     titulo: 'Palestras',
-    dimensao: 'Compartilhamos',
+    dimensao: 'Compartilho',
     resumo:
       'Conversas sobre inovação, criatividade, tecnologias emergentes, experiências digitais e suas aplicações na educação, na cultura e no trabalho.',
     itens: [
@@ -70,7 +70,7 @@ export const servicos = [
   {
     id: 'oficinas',
     titulo: 'Oficinas',
-    dimensao: 'Compartilhamos',
+    dimensao: 'Compartilho',
     resumo:
       'Atividades práticas e formativas que aproximam as pessoas da tecnologia pela experimentação, pela criação e pelo aprendizado em grupo.',
     itens: [

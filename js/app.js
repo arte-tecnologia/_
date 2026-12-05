@@ -127,7 +127,7 @@ function renderProjetos(el) {
       <span class="rotulo">${String(projetos.length + 1).padStart(2, '0')}</span>
       <h3>Próximo projeto</h3>
       <p>Este espaço já está reservado para a próxima experiência. Tem uma ideia que precisa sair do papel?</p>
-      <a class="botao botao--linha" href="#contato" data-cta="projeto">Criar com a gente →</a>
+      <a class="botao botao--linha" href="#contato" data-cta="projeto">Criar comigo →</a>
     </article>
   </div>`;
   el.innerHTML = html;

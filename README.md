@@ -2,9 +2,9 @@
 
 Portal *one page* que reúne os projetos, as soluções e os serviços de Arte & Tecnologia.
 
-**Criamos.** Projetos, experiências e soluções que integram arte e tecnologia.
-**Compartilhamos.** Conhecimento por meio de palestras e oficinas.
-**Orientamos.** Instituições e organizações com consultorias especializadas.
+**Crio.** Projetos, experiências e soluções que integram arte e tecnologia.
+**Compartilho.** Conhecimento por meio de palestras e oficinas.
+**Oriento.** Instituições e organizações com consultorias especializadas.
 
 O portal só apresenta e dá acesso aos projetos. Cada projeto continua no seu repositório e no seu
 endereço originais. O [Holograma Naves do Conhecimento](https://projetos-ebat.github.io/holograma-naves/), por
@@ -15,9 +15,9 @@ exemplo, segue em [Projetos-EBAT/holograma-naves](https://github.com/Projetos-EB
 | # | Seção | O que mostra |
 |---|-------|--------------|
 | 0 | Abertura | Um "&" feito de partículas de luz que se espalham com o cursor ou o dedo e se desfazem ao rolar a página |
-| 1 | Apresentação | Manifesto e as três frentes: Criamos, Compartilhamos, Orientamos |
+| 1 | Apresentação | Manifesto e as três frentes: Crio, Compartilho, Oriento |
 | 2 | Serviços | Consultorias, palestras e oficinas, com chamadas para contato e o passo a passo da contratação (sem preços) |
-| 3 | Equipe | Marina Micas Jardim, única dona e responsável pelo serviço, com foto original e LinkedIn |
+| 3 | Quem sou | Marina Micas Jardim, que conduz sozinha a Arte & Tecnologia, com foto original e LinkedIn |
 | 4 | Projetos | Holograma Naves em destaque, com simulação da transição em cacos de luz, créditos de participação e espaço para os próximos |
 | 5 | Experiências em desenvolvimento | RPG das Linguagens de Programação: cartas dos personagens e uma prévia de batalha |
 | 6 | Contato | Botão para o LinkedIn de Marina Micas Jardim |
