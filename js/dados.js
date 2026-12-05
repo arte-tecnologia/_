@@ -16,7 +16,7 @@ export const site = {
 
 /* --------------------------------------------------------------------------
    CONTATO
-   Canal atual: o LinkedIn de cada profissional (lista `equipe`).
+   Canal atual: o LinkedIn de Marina Micas Jardim (lista `equipe`).
    Com os campos abaixo vazios, a seção de contato mostra o LinkedIn de cada
    profissional e os botões do site levam até ela.
    Se um dia quiserem outro canal, basta preencher UM dos campos e todos os
@@ -86,8 +86,9 @@ export const servicos = [
 
 /* --------------------------------------------------------------------------
    EQUIPE
-   Profissionais que conduzem as iniciativas hoje. Para incluir alguém,
-   coloque a foto original em assets/equipe/ e adicione um item aqui.
+   Marina Micas Jardim é a única dona e responsável por Arte & Tecnologia.
+   Para apresentar outra pessoa no futuro, coloque a foto original em
+   assets/equipe/ e adicione um item aqui.
    -------------------------------------------------------------------------- */
 export const equipe = [
   {
@@ -97,13 +98,6 @@ export const equipe = [
     linkedin: 'https://www.linkedin.com/in/marinamicas/',
     // Ponto de foco da foto no recorte (CSS object-position)
     foco: '50% 35%',
-  },
-  {
-    nome: 'Iara Magalhães B. Bartalini',
-    foto: 'assets/equipe/iara.jpeg',
-    alt: 'Fotografia de Iara Magalhães B. Bartalini',
-    linkedin: 'https://www.linkedin.com/in/iaiakedemy/',
-    foco: '50% 30%',
   },
 ];
 
@@ -129,6 +123,8 @@ export const projetos = [
       { rotulo: '32 naves', texto: 'Vídeos de todas as Naves do Conhecimento, com mapa da cidade.' },
     ],
     tecnologias: ['PWA', 'Vosk (WebAssembly)', 'Silero VAD', 'Three.js', 'GLSL'],
+    // Quem participou do projeto (só o nome, sem link)
+    creditos: [{ papel: 'Participação', nome: 'Iara Magalhães B. Bartalini' }],
     comandos: ['nave cinco decola', 'nave mapa', 'nave doze decola', 'nave noventa e nove'],
     midia: {
       video: 'assets/projetos/holograma/mapa-loop.mp4',

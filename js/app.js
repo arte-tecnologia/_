@@ -72,6 +72,7 @@ function renderProjetos(el) {
           ${(p.funcionalidades || []).map((f) => `<div><dt>${esc(f.rotulo)}</dt><dd>${esc(f.texto)}</dd></div>`).join('')}
         </dl>
         <ul class="etiquetas">${(p.tecnologias || []).map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
+        ${(p.creditos || []).length ? `<p class="vitrine__creditos">${p.creditos.map((c) => `<span>${esc(c.papel)}</span> ${esc(c.nome)}`).join(' · ')}</p>` : ''}
         <div class="vitrine__acoes">
           ${p.links
             .map(

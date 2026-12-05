@@ -17,10 +17,10 @@ exemplo, segue em [Projetos-EBAT/holograma-naves](https://github.com/Projetos-EB
 | 0 | Abertura | Um "&" feito de partículas de luz que se espalham com o cursor ou o dedo e se desfazem ao rolar a página |
 | 1 | Apresentação | Manifesto e as três frentes: Criamos, Compartilhamos, Orientamos |
 | 2 | Serviços | Consultorias, palestras e oficinas, com chamadas para contato e o passo a passo da contratação (sem preços) |
-| 3 | Equipe | Marina Micas Jardim e Iara Magalhães B. Bartalini, com fotos originais e LinkedIn |
-| 4 | Projetos | Holograma Naves em destaque, com simulação da transição em cacos de luz, e espaço para os próximos |
+| 3 | Equipe | Marina Micas Jardim, única dona e responsável pelo serviço, com foto original e LinkedIn |
+| 4 | Projetos | Holograma Naves em destaque, com simulação da transição em cacos de luz, créditos de participação e espaço para os próximos |
 | 5 | Experiências em desenvolvimento | RPG das Linguagens de Programação: cartas dos personagens e uma prévia de batalha |
-| 6 | Contato | Botões para o LinkedIn de cada profissional |
+| 6 | Contato | Botão para o LinkedIn de Marina Micas Jardim |
 
 ## Como atualizar o conteúdo
 
@@ -32,11 +32,12 @@ preciso mexer em HTML ou CSS para:
 - **Novo serviço:** adicione um item em `servicos`. O botão do serviço já leva à seção de contato.
 - **Nova pessoa na equipe:** coloque a foto original em `assets/equipe/` e adicione um item em `equipe`. O campo
   `foco` ajusta o enquadramento da foto (ex.: `'50% 30%'`), sem alterar a imagem.
+- **Créditos de um projeto:** use o campo `creditos` do projeto (ex.: `{ papel: 'Participação', nome: '...' }`).
 - **Novo personagem do RPG:** adicione um item em `rpg.personagens`.
 
 ## Canal de contato
 
-Hoje o contato é feito pelo LinkedIn da equipe. Para usar outro canal, preencha em `js/dados.js`, no bloco `contato`, pelo menos um campo:
+Hoje o contato é feito pelo LinkedIn de Marina Micas Jardim. Para usar outro canal, preencha em `js/dados.js`, no bloco `contato`, pelo menos um campo:
 
 ```js
 export const contato = {
@@ -48,7 +49,7 @@ export const contato = {
 
 - Com **agenda**, o botão "Agendar reunião" abre o link direto.
 - Com **WhatsApp** ou **e-mail**, a seção de contato mostra esses canais.
-- **Sem nenhum desses (padrão atual)**, a seção de contato mostra o LinkedIn de cada profissional.
+- **Sem nenhum desses (padrão atual)**, a seção de contato mostra o LinkedIn de quem está na lista `equipe`.
 
 ## Rodar no computador
 
@@ -87,5 +88,5 @@ assets/projetos/      imagens de cada projeto
 
 ## Créditos das imagens
 
-- Fotografias da equipe: enviadas pelas próprias profissionais, usadas sem alterações.
+- Fotografia da equipe: enviada pela própria profissional, usada sem alterações.
 - Quadros e prévias do Holograma Naves: extraídos do próprio projeto.
