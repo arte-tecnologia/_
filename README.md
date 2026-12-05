@@ -2,9 +2,9 @@
 
 Portal *one page* que reúne os projetos, as soluções e os serviços de Arte & Tecnologia.
 
-**Crio.** Projetos, experiências e soluções que integram arte e tecnologia.
-**Compartilho.** Conhecimento por meio de palestras e oficinas.
-**Oriento.** Instituições e organizações com consultorias especializadas.
+**Criações.** Projetos, experiências e soluções que integram arte e tecnologia.
+**Compartilhamentos.** Conhecimento por meio de palestras e oficinas.
+**Orientações.** Instituições e organizações com consultorias especializadas.
 
 O portal só apresenta e dá acesso aos projetos. Cada projeto continua no seu repositório e no seu
 endereço originais. O [Holograma Naves do Conhecimento](https://projetos-ebat.github.io/holograma-naves/), por
@@ -15,7 +15,7 @@ exemplo, segue em [Projetos-EBAT/holograma-naves](https://github.com/Projetos-EB
 | # | Seção | O que mostra |
 |---|-------|--------------|
 | 0 | Abertura | Um "&" feito de partículas de luz que se espalham com o cursor ou o dedo e se desfazem ao rolar a página |
-| 1 | Apresentação | Manifesto e as três frentes: Crio, Compartilho, Oriento |
+| 1 | Apresentação | Manifesto e as três frentes: Criações, Compartilhamentos, Orientações |
 | 2 | Serviços | Consultorias, palestras e oficinas, com chamadas para contato e o passo a passo da contratação (sem preços) |
 | 3 | Quem sou | Marina Micas Jardim, que conduz sozinha a Arte & Tecnologia, com foto original e LinkedIn |
 | 4 | Projetos | Holograma Naves em destaque, com simulação da transição em cacos de luz, créditos de participação e espaço para os próximos |
@@ -34,6 +34,10 @@ preciso mexer em HTML ou CSS para:
   `foco` ajusta o enquadramento da foto (ex.: `'50% 30%'`), sem alterar a imagem.
 - **Créditos de um projeto:** use o campo `creditos` do projeto (ex.: `{ papel: 'Participação', nome: '...' }`).
 - **Novo personagem do RPG:** adicione um item em `rpg.personagens`.
+
+> **Cache:** o `index.html` carrega CSS, JS, `dados.js` e a thumbnail com `?v=AAAAMMDD`. Ao publicar uma
+> mudança de texto ou estilo, troque esse número (no `index.html` e no `import` de `js/app.js`) para que os
+> navegadores e as prévias de link busquem a versão nova.
 
 ## Canal de contato
 
@@ -82,6 +86,7 @@ assets/projetos/      imagens de cada projeto
 
 - Respeita a preferência do sistema por menos movimento (`prefers-reduced-motion`): partículas, cacos e
   animações ficam paradas.
+- Com mouse, o ponteiro do sistema fica oculto e só o círculo de luz acompanha o movimento. Em telas de toque e com movimento reduzido, o ponteiro normal é mantido.
 - Navegação por teclado, link "pular para o conteúdo" e textos alternativos nas imagens.
 - As animações pausam quando a seção sai da tela.
 - Sem dependências nem frameworks: HTML, CSS e JavaScript puros.
