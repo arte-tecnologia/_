@@ -236,78 +236,34 @@ export const projetos = [
 ];
 
 /* --------------------------------------------------------------------------
-   EXPERIÊNCIAS EM DESENVOLVIMENTO · RPG Educacional
-   O jogo completo poderá ser montado no elemento #rpg-palco (ver README).
+   JOGOS EDUCATIVOS
+   Os dois RPGs publicados, apresentados por público. `projeto` aponta para o
+   `id` do item na lista `projetos`: imagem, título, chamada e links vêm de lá.
    -------------------------------------------------------------------------- */
-export const rpg = {
-  titulo: 'RPG das Linguagens de Programação',
-  status: 'Em desenvolvimento',
-  conceito:
-    'Um universo em que as linguagens de programação são personagens. Cada uma tem personalidade, habilidades, forças e fraquezas inspiradas nas suas características técnicas e nos seus usos reais. As batalhas são problemas de verdade do mundo da programação, e só avança quem aprende, entende o código e resolve o desafio.',
-  mecanicas: [
-    { titulo: 'Personagens fiéis', texto: 'Cada personagem representa a linguagem como ela é, com suas virtudes e manias.' },
-    { titulo: 'Batalhas reais', texto: 'Os inimigos são bugs, gargalos e problemas que programadores enfrentam de verdade.' },
-    { titulo: 'Aprender para avançar', texto: 'Ler código, entender conceitos e aplicar o que aprendeu é o que libera a próxima fase.' },
-    { titulo: 'Estratégia', texto: 'Escolher a linguagem certa para cada desafio faz parte do jogo.' },
-  ],
-  // atributos de 1 a 5
-  personagens: [
+export const jogos = {
+  intro: 'Dois RPGs para aprender programação jogando, um para cada momento da jornada.',
+  itens: [
     {
-      nome: 'Python', classe: 'Sábia Encantadora', cor: '#3f7cc0', simbolo: 'py',
-      personalidade: 'Calma, clara e acolhedora. Explica tudo como se fosse simples.',
-      habilidade: 'Feitiço da Biblioteca Infinita: invoca um pacote pronto para quase qualquer problema.',
-      fraqueza: 'Lentidão do Intérprete: perde para rivais compilados em provas de velocidade.',
-      atributos: { velocidade: 2, versatilidade: 5, curva: 5, ecossistema: 5 },
+      projeto: 'rpg-linguagem-de-programas',
+      publico: 'Público jovem',
+      paraQuem: 'Crianças, adolescentes e quem está começando a programar.',
+      destaques: [
+        'Três mapas 3D: Floresta da Sintaxe, Arquipélago Assíncrono e Cidadela do Kernel',
+        'Perfil infantil (até 15 anos), com perguntas e explicações em linguagem simples',
+        'Mestre do Jogo que dá dicas e ajusta a dificuldade',
+        'Certificado de trajetória em PDF, gerado sem internet',
+      ],
     },
     {
-      nome: 'JavaScript', classe: 'Trapaceira Ubíqua', cor: '#e3c32b', simbolo: 'js',
-      personalidade: 'Inquieta e onipresente. Está em todo navegador e às vezes surpreende até a si mesma.',
-      habilidade: 'Laço de Eventos: age em muitas frentes ao mesmo tempo sem travar.',
-      fraqueza: 'Coerção Caótica: "1" + 1 vira "11" nos piores momentos.',
-      atributos: { velocidade: 3, versatilidade: 5, curva: 4, ecossistema: 5 },
-    },
-    {
-      nome: 'TypeScript', classe: 'Guardiã dos Tipos', cor: '#3178c6', simbolo: 'ts',
-      personalidade: 'Herdeira de JavaScript que decidiu pôr ordem na casa.',
-      habilidade: 'Escudo Estático: detecta erros antes que o código entre em batalha.',
-      fraqueza: 'Ritual de Compilação: precisa ser traduzida antes de agir.',
-      atributos: { velocidade: 3, versatilidade: 4, curva: 3, ecossistema: 4 },
-    },
-    {
-      nome: 'Java', classe: 'Cavaleiro Corporativo', cor: '#e76f00', simbolo: 'jv',
-      personalidade: 'Disciplinado, formal e confiável. Segue o protocolo à risca.',
-      habilidade: 'Escreva uma Vez: roda em qualquer reino que tenha uma JVM.',
-      fraqueza: 'Armadura Verbosa: precisa de muitas linhas para dar um passo.',
-      atributos: { velocidade: 4, versatilidade: 4, curva: 3, ecossistema: 5 },
-    },
-    {
-      nome: 'C#', classe: 'Arquiteta Polivalente', cor: '#9b4f96', simbolo: 'c#',
-      personalidade: 'Elegante e organizada. Constrói de jogos a sistemas inteiros.',
-      habilidade: 'Forja de Mundos: domina motores de jogos e aplicações completas.',
-      fraqueza: 'Laços com o Império: rende mais dentro do ecossistema que a criou.',
-      atributos: { velocidade: 4, versatilidade: 4, curva: 3, ecossistema: 4 },
-    },
-    {
-      nome: 'C++', classe: 'Ferreiro do Metal', cor: '#00599c', simbolo: '++',
-      personalidade: 'Poderoso, exigente e direto. Conversa de perto com a máquina.',
-      habilidade: 'Controle Absoluto: manipula memória e desempenho no limite.',
-      fraqueza: 'Lâmina sem Cabo: um ponteiro mal usado fere quem o empunha.',
-      atributos: { velocidade: 5, versatilidade: 4, curva: 1, ecossistema: 4 },
-    },
-    {
-      nome: 'PHP', classe: 'Veterano da Web', cor: '#777bb3', simbolo: 'php',
-      personalidade: 'Pragmático e resistente. Sustenta boa parte da web há décadas.',
-      habilidade: 'Servidor Incansável: põe um site no ar com pouquíssimo preparo.',
-      fraqueza: 'Cicatrizes do Passado: carrega inconsistências de versões antigas.',
-      atributos: { velocidade: 3, versatilidade: 3, curva: 4, ecossistema: 4 },
+      projeto: 'rpg-cartas',
+      publico: 'Público adulto',
+      paraQuem: 'Profissionais e estudantes de tecnologia que querem pensar como arquitetos de software.',
+      destaques: [
+        'Squad de 12 entre 48 cartas: linguagens, frameworks, infraestrutura e práticas',
+        'Seis frentes de batalha, do MVP de 48 horas ao ecossistema global',
+        'Consequências reais em produção, com hot-swap e Degradação Crítica',
+        'Certificado com patente, conquistas e pontos a melhorar',
+      ],
     },
   ],
-};
-
-/* Rótulos dos atributos mostrados nas cartas do RPG */
-export const rotulosAtributos = {
-  velocidade: 'Velocidade',
-  versatilidade: 'Versatilidade',
-  curva: 'Facilidade',
-  ecossistema: 'Ecossistema',
 };

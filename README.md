@@ -19,7 +19,7 @@ exemplo, segue em [Projetos-EBAT/holograma-naves](https://github.com/Projetos-EB
 | 2 | Serviços | Consultorias, palestras e oficinas, com chamadas para contato e o passo a passo da contratação (sem preços) |
 | 3 | Quem sou | Marina Micas Jardim, que conduz sozinha a Arte & Tecnologia, com foto original e LinkedIn |
 | 4 | Projetos | Holograma Naves em destaque (simulação dos cacos de luz e créditos), mais Canivete Brasileiro, Diário de Saúde, RPG Linguagem de Programas, Protocolo Produção, Literadados e Modo Ave, cada um com tecnologias, valor agregado e links |
-| 5 | Experiências em desenvolvimento | RPG das Linguagens de Programação: cartas dos personagens e uma prévia de batalha |
+| 5 | Jogos educativos | Os dois RPGs publicados, por público: RPG Linguagem de Programas (jovem) e Protocolo Produção (adulto) |
 | 6 | Contato | Botão para o LinkedIn de Marina Micas Jardim |
 
 ## Como atualizar o conteúdo
@@ -33,7 +33,7 @@ preciso mexer em HTML ou CSS para:
 - **Nova pessoa na equipe:** coloque a foto original em `assets/equipe/` e adicione um item em `equipe`. O campo
   `foco` ajusta o enquadramento da foto (ex.: `'50% 30%'`), sem alterar a imagem.
 - **Créditos de um projeto:** use o campo `creditos` do projeto (ex.: `{ papel: 'Participação', nome: '...' }`).
-- **Novo personagem do RPG:** adicione um item em `rpg.personagens`.
+- **Jogos educativos:** edite `jogos` em `js/dados.js`. Cada item aponta para um projeto da lista `projetos` (campo `projeto`) e define público, para quem é e destaques.
 
 > **Cache:** o `index.html` carrega CSS, JS, `dados.js` e a thumbnail com `?v=AAAAMMDD`. Ao publicar uma
 > mudança de texto ou estilo, troque esse número (no `index.html` e no `import` de `js/app.js`) para que os
@@ -75,7 +75,7 @@ Não há etapa de build. Em **Settings → Pages → Build and deployment**, esc
 index.html            estrutura das seções
 css/estilo.css        identidade visual, layout responsivo e animações
 js/dados.js           TODO o conteúdo (editar aqui)
-js/app.js             monta as seções e liga as interações (menu, CTAs, cartas)
+js/app.js             monta as seções e liga as interações (menu, CTAs, projetos e jogos)
 js/campo.js           partículas da abertura (canvas)
 js/holograma.js       simulação da transição em cacos do Holograma Naves
 assets/equipe/        fotografias originais da equipe

@@ -1,5 +1,5 @@
 /* Arte & Tecnologia · monta as seções a partir de js/dados.js e liga as interações. */
-import { site, contato, servicos, equipe, projetos, rpg, rotulosAtributos } from './dados.js?v=20261205c';
+import { site, contato, servicos, equipe, projetos, jogos } from './dados.js?v=20261205d';
 import { iniciarCampo } from './campo.js';
 import { iniciarHolograma } from './holograma.js';
 
@@ -139,78 +139,29 @@ function renderProjetos(el) {
   el.innerHTML = html;
 }
 
-function barras(attr) {
-  return Object.entries(attr)
-    .map(
-      ([k, v]) => `
-    <div class="atributo"><span>${esc(rotulosAtributos[k] || k)}</span>
-      <span class="atributo__barra" role="img" aria-label="${v} de 5">${Array.from({ length: 5 }, (_, k) => `<i${k < v ? ' class="on"' : ''}></i>`).join('')}</span>
-    </div>`
-    )
-    .join('');
-}
-
-function renderRpg(el) {
+function renderJogos(el) {
   el.innerHTML = `
-    <div class="rpg__abertura revelar">
-      <div class="rpg__terminal" aria-hidden="true">
-        <span class="rpg__prompt">&gt;</span> <span data-digitar="carregar_universo('linguagens')"></span><span class="cursor-texto">▌</span>
-      </div>
-      <p class="rotulo"><span class="selo">${esc(rpg.status)}</span></p>
-      <h3 class="rpg__titulo">${esc(rpg.titulo)}</h3>
-      <p class="rpg__conceito">${esc(rpg.conceito)}</p>
-    </div>
-
-    <ul class="rpg__mecanicas">
-      ${rpg.mecanicas.map((m, i) => `<li class="revelar" style="--i:${i}"><strong>${esc(m.titulo)}</strong>${esc(m.texto)}</li>`).join('')}
-    </ul>
-
-    <p class="rpg__instrucao revelar">Escolha um personagem para virar a carta.</p>
-    <div class="rpg__elenco" role="list">
-      ${rpg.personagens
-        .map(
-          (c, i) => `
-        <div class="carta revelar" role="listitem" style="--cor:${esc(c.cor)}; --i:${i}">
-          <button class="carta__miolo" type="button" aria-pressed="false" aria-label="${esc(c.nome)}, ${esc(c.classe)}. Virar carta">
-            <span class="carta__frente">
-              <span class="carta__sigilo" aria-hidden="true">${esc(c.simbolo)}</span>
-              <span class="carta__nome">${esc(c.nome)}</span>
-              <span class="carta__classe">${esc(c.classe)}</span>
-              <span class="carta__pers">${esc(c.personalidade)}</span>
-            </span>
-            <span class="carta__verso">
-              <span class="carta__nome carta__nome--p">${esc(c.nome)}</span>
-              <span class="carta__bloco"><b>Habilidade</b>${esc(c.habilidade)}</span>
-              <span class="carta__bloco carta__bloco--fraq"><b>Fraqueza</b>${esc(c.fraqueza)}</span>
-              <span class="carta__atributos">${barras(c.atributos)}</span>
-            </span>
-          </button>
-        </div>`
-        )
-        .join('')}
-      <div class="carta carta--trancada revelar" role="listitem" style="--cor:#5a5f72; --i:${rpg.personagens.length}">
-        <div class="carta__miolo" aria-label="Próximo personagem ainda bloqueado">
-          <span class="carta__frente">
-            <span class="carta__sigilo" aria-hidden="true">?</span>
-            <span class="carta__nome">Próximo personagem</span>
-            <span class="carta__classe">bloqueado</span>
-            <span class="carta__pers">Rust, Go, Kotlin, SQL... Quem entra no universo depois?</span>
-          </span>
+    <p class="jogos__intro revelar">${esc(jogos.intro)}</p>
+    <div class="jogos__grade">
+      ${jogos.itens
+        .map((j, i) => {
+          const p = projetos.find((x) => x.id === j.projeto);
+          if (!p) return '';
+          const principal = (p.links || []).find((l) => l.principal);
+          return `
+      <article class="jogo jogo--${i % 2 ? 'adulto' : 'jovem'} revelar" style="--i:${i}">
+        <span class="jogo__publico">${esc(j.publico)}</span>
+        ${p.midia?.poster ? `<a class="jogo__capa" href="${esc(principal?.url || '#')}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="${esc(p.midia.poster)}" alt="" loading="lazy"></a>` : ''}
+        <h3 class="jogo__titulo">${esc(p.titulo)}</h3>
+        <p class="jogo__chamada">${esc(p.chamada || '')}</p>
+        <p class="jogo__para"><span>Para quem</span>${esc(j.paraQuem)}</p>
+        <ul class="jogo__destaques">${j.destaques.map((d) => `<li>${esc(d)}</li>`).join('')}</ul>
+        <div class="jogo__acoes">
+          ${(p.links || []).map((l) => `<a class="botao ${l.principal ? 'botao--cheio' : 'botao--linha'}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.rotulo)} ↗</a>`).join('')}
         </div>
-      </div>
-    </div>
-
-    <div class="rpg__palco revelar" id="rpg-palco" data-rpg-palco>
-      <p class="rotulo">prévia de batalha</p>
-      <p class="rpg__desafio"><span class="rpg__inimigo">⚠ Um desafio apareceu!</span>
-        Um site precisa reagir aos cliques das pessoas sem recarregar a página. Quem você chama para a batalha?</p>
-      <div class="rpg__opcoes">
-        <button type="button" class="comando" data-resp="ok">JavaScript</button>
-        <button type="button" class="comando" data-resp="cpp">C++</button>
-        <button type="button" class="comando" data-resp="php">PHP</button>
-      </div>
-      <p class="rpg__resultado" aria-live="polite"></p>
-      <p class="rpg__breve">O jogo completo vai morar aqui. Em breve.</p>
+      </article>`;
+        })
+        .join('')}
     </div>`;
 }
 
@@ -332,7 +283,7 @@ function ligarCursor() {
   let x = innerWidth / 2, y = innerHeight / 2, cx = x, cy = y;
   addEventListener('pointermove', (e) => { x = e.clientX; y = e.clientY; c.classList.add('vivo'); }, { passive: true });
   document.addEventListener('pointerover', (e) => {
-    c.classList.toggle('grande', Boolean(e.target.closest('a, button, label, .carta')));
+    c.classList.toggle('grande', Boolean(e.target.closest('a, button, label')));
   });
   document.addEventListener('pointerleave', () => c.classList.remove('vivo'));
   (function loop() {
@@ -375,51 +326,13 @@ function ligarInclinacao() {
   });
 }
 
-function ligarRpg() {
-  $$('.carta__miolo').forEach((b) =>
-    b.addEventListener('click', () => {
-      const virada = b.classList.toggle('virada');
-      b.setAttribute('aria-pressed', String(virada));
-    })
-  );
-  const res = $('.rpg__resultado');
-  const respostas = {
-    ok: 'Vitória! JavaScript é a linguagem dos navegadores: escuta os cliques e muda a página na hora. Bônus de experiência +10.',
-    cpp: 'C++ é poderosíssimo, mas não roda direto no navegador. A batalha ficou difícil. Tente de novo!',
-    php: 'PHP trabalha no servidor: para reagir sem recarregar a página, ele precisa da ajuda de outra linguagem. Tente de novo!',
-  };
-  $$('[data-resp]').forEach((b) =>
-    b.addEventListener('click', () => {
-      $$('[data-resp]').forEach((x) => x.classList.remove('certo', 'errado'));
-      b.classList.add(b.dataset.resp === 'ok' ? 'certo' : 'errado');
-      res.textContent = respostas[b.dataset.resp];
-    })
-  );
-
-  // Terminal que "digita"
-  const alvo = $('[data-digitar]');
-  if (!alvo) return;
-  const texto = alvo.dataset.digitar;
-  if (movimentoReduzido) return void (alvo.textContent = texto);
-  const obs = new IntersectionObserver(([en]) => {
-    if (!en.isIntersecting) return;
-    obs.disconnect();
-    let i = 0;
-    const t = setInterval(() => {
-      alvo.textContent = texto.slice(0, ++i);
-      if (i >= texto.length) clearInterval(t);
-    }, 55);
-  });
-  obs.observe(alvo);
-}
-
 /* ---------------- Início ---------------- */
 
 const alvos = {
   servicos: renderServicos,
   equipe: renderEquipe,
   projetos: renderProjetos,
-  rpg: renderRpg,
+  jogos: renderJogos,
   canais: renderCanais,
 };
 $$('[data-render]').forEach((el) => alvos[el.dataset.render]?.(el));
@@ -434,7 +347,6 @@ ligarCtas();
 ligarCursor();
 ligarMagneticos();
 ligarInclinacao();
-ligarRpg();
 iniciarCampo($('.abertura__campo'), { reduzido: movimentoReduzido });
 iniciarHolograma($('[data-holograma]'), {
   quadros: projetos.find((p) => p.destaque)?.midia?.quadros || [],
