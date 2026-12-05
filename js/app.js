@@ -1,5 +1,5 @@
 /* Arte & Tecnologia · monta as seções a partir de js/dados.js e liga as interações. */
-import { site, contato, servicos, equipe, projetos, jogos } from './dados.js?v=20261205d';
+import { site, contato, servicos, equipe, projetos, jogos } from './dados.js?v=20261205e';
 import { iniciarCampo } from './campo.js';
 import { iniciarHolograma } from './holograma.js';
 

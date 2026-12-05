@@ -152,8 +152,8 @@ export const projetos = [
     valor: 'Encontra em segundos a ferramenta certa para cada problema e guarda o que funcionou, mesmo sem internet.',
     midia: { poster: 'assets/projetos/canivete-brasileiro/capa.jpg' },
     links: [
-      { rotulo: 'Acessar', url: 'https://meusestudos.github.io/canivete-brasileiro/', principal: true },
-      { rotulo: 'Código', url: 'https://github.com/meusestudos/canivete-brasileiro' },
+      { rotulo: 'Acessar', url: 'https://meusestudos.github.io/CaniveteBrasileiro/', principal: true },
+      { rotulo: 'Código', url: 'https://github.com/meusestudos/CaniveteBrasileiro' },
     ],
   },
   {
@@ -167,8 +167,8 @@ export const projetos = [
     valor: 'Acompanhamento de saúde por voz com privacidade total: a transcrição e os dados ficam só no aparelho.',
     midia: { poster: 'assets/projetos/diario-de-saude/capa.jpg' },
     links: [
-      { rotulo: 'Acessar', url: 'https://meusestudos.github.io/saude/', principal: true },
-      { rotulo: 'Código', url: 'https://github.com/meusestudos/saude' },
+      { rotulo: 'Acessar', url: 'https://meusestudos.github.io/DiarioSaude/', principal: true },
+      { rotulo: 'Código', url: 'https://github.com/meusestudos/DiarioSaude' },
     ],
   },
   {
@@ -182,8 +182,8 @@ export const projetos = [
     valor: 'Arte-educação em programação para jovens e adultos, com perfil infantil, Diário de Bordo e certificado gerado offline.',
     midia: { poster: 'assets/projetos/rpg-linguagem-de-programas/capa.jpg' },
     links: [
-      { rotulo: 'Jogar', url: 'https://meusestudos.github.io/RPG-Linguagem-de-Programas/', principal: true },
-      { rotulo: 'Código', url: 'https://github.com/meusestudos/RPG-Linguagem-de-Programas' },
+      { rotulo: 'Jogar', url: 'https://meusestudos.github.io/RPG-LP-Mundos/', principal: true },
+      { rotulo: 'Código', url: 'https://github.com/meusestudos/RPG-LP-Mundos' },
     ],
   },
   {
@@ -197,8 +197,8 @@ export const projetos = [
     valor: 'Ensina decisões reais de arquitetura de software pelas consequências em produção, com balanceamento verificado por um solucionador.',
     midia: { poster: 'assets/projetos/rpg-cartas/capa.jpg' },
     links: [
-      { rotulo: 'Jogar', url: 'https://meusestudos.github.io/RPG-Cartas/', principal: true },
-      { rotulo: 'Código', url: 'https://github.com/meusestudos/RPG-Cartas' },
+      { rotulo: 'Jogar', url: 'https://meusestudos.github.io/RPG-LP-Cartas/', principal: true },
+      { rotulo: 'Código', url: 'https://github.com/meusestudos/RPG-LP-Cartas' },
     ],
   },
   {
@@ -227,8 +227,8 @@ export const projetos = [
     valor: 'Diversão e descoberta da avifauna com IA generativa rodando no próprio aparelho, sem servidor e sem enviar fotos.',
     midia: { poster: 'assets/projetos/modo-ave/capa.jpg' },
     links: [
-      { rotulo: 'Acessar', url: 'https://meusestudos.github.io/Modo-Ave/', principal: true },
-      { rotulo: 'Código', url: 'https://github.com/meusestudos/Modo-Ave' },
+      { rotulo: 'Acessar', url: 'https://meusestudos.github.io/ModoAve/', principal: true },
+      { rotulo: 'Código', url: 'https://github.com/meusestudos/ModoAve' },
     ],
   },
   // Para incluir outro projeto, copie um dos itens acima, troque os textos e
