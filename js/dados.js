@@ -177,7 +177,7 @@ export const projetos = [
     titulo: 'RPG Linguagem de Programas',
     chamada: 'Aprenda código resolvendo batalhas reais.',
     descricao:
-      'RPG 3D low-poly em que Pyra (Python), Kaito (JavaScript/TypeScript) e Valkyrie Ferrum (Rust) enfrentam 14 batalhas com bugs de verdade em três mapas, guiados por um Mestre que adapta a dificuldade.',
+      'Jogo educativo para o público jovem: RPG 3D low-poly em que Pyra (Python), Kaito (JavaScript/TypeScript) e Valkyrie Ferrum (Rust) enfrentam 14 batalhas com bugs de verdade em três mapas, guiados por um Mestre que adapta a dificuldade.',
     tecnologias: ['Three.js', 'cannon-es', 'GSAP', 'Vite + PWA', 'jsPDF'],
     valor: 'Arte-educação em programação para jovens e adultos, com perfil infantil, Diário de Bordo e certificado gerado offline.',
     midia: { poster: 'assets/projetos/rpg-linguagem-de-programas/capa.jpg' },
@@ -192,7 +192,7 @@ export const projetos = [
     titulo: 'Protocolo Produção: Arquitetos do Caos',
     chamada: 'Monte seu squad de engenharia e mantenha o sistema no ar.',
     descricao:
-      'RPG de cartas cyberpunk: escolha 12 de 48 cartas (linguagens, frameworks, infraestrutura e práticas) e atravesse 6 frentes de batalha, do MVP de 48 horas ao ecossistema global.',
+      'Jogo educativo para o público adulto: RPG de cartas cyberpunk em que você escolhe 12 de 48 cartas (linguagens, frameworks, infraestrutura e práticas) e atravessa 6 frentes de batalha, do MVP de 48 horas ao ecossistema global.',
     tecnologias: ['PWA offline', 'HTML, CSS e JS puros', 'Canvas', 'localStorage + IndexedDB'],
     valor: 'Ensina decisões reais de arquitetura de software pelas consequências em produção, com balanceamento verificado por um solucionador.',
     midia: { poster: 'assets/projetos/rpg-cartas/capa.jpg' },
@@ -234,36 +234,3 @@ export const projetos = [
   // Para incluir outro projeto, copie um dos itens acima, troque os textos e
   // coloque a imagem de divulgação do próprio projeto em assets/projetos/<id>/.
 ];
-
-/* --------------------------------------------------------------------------
-   JOGOS EDUCATIVOS
-   Os dois RPGs publicados, apresentados por público. `projeto` aponta para o
-   `id` do item na lista `projetos`: imagem, título, chamada e links vêm de lá.
-   -------------------------------------------------------------------------- */
-export const jogos = {
-  intro: 'Dois RPGs para aprender programação jogando, um para cada momento da jornada.',
-  itens: [
-    {
-      projeto: 'rpg-linguagem-de-programas',
-      publico: 'Público jovem',
-      paraQuem: 'Crianças, adolescentes e quem está começando a programar.',
-      destaques: [
-        'Três mapas 3D: Floresta da Sintaxe, Arquipélago Assíncrono e Cidadela do Kernel',
-        'Perfil infantil (até 15 anos), com perguntas e explicações em linguagem simples',
-        'Mestre do Jogo que dá dicas e ajusta a dificuldade',
-        'Certificado de trajetória em PDF, gerado sem internet',
-      ],
-    },
-    {
-      projeto: 'rpg-cartas',
-      publico: 'Público adulto',
-      paraQuem: 'Profissionais e estudantes de tecnologia que querem pensar como arquitetos de software.',
-      destaques: [
-        'Squad de 12 entre 48 cartas: linguagens, frameworks, infraestrutura e práticas',
-        'Seis frentes de batalha, do MVP de 48 horas ao ecossistema global',
-        'Consequências reais em produção, com hot-swap e Degradação Crítica',
-        'Certificado com patente, conquistas e pontos a melhorar',
-      ],
-    },
-  ],
-};

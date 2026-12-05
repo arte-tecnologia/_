@@ -1,5 +1,5 @@
 /* Arte & Tecnologia · monta as seções a partir de js/dados.js e liga as interações. */
-import { site, contato, servicos, equipe, projetos, jogos } from './dados.js?v=20261205e';
+import { site, contato, servicos, equipe, projetos } from './dados.js?v=20261205f';
 import { iniciarCampo } from './campo.js';
 import { iniciarHolograma } from './holograma.js';
 
@@ -137,32 +137,6 @@ function renderProjetos(el) {
     </article>
   </div>`;
   el.innerHTML = html;
-}
-
-function renderJogos(el) {
-  el.innerHTML = `
-    <p class="jogos__intro revelar">${esc(jogos.intro)}</p>
-    <div class="jogos__grade">
-      ${jogos.itens
-        .map((j, i) => {
-          const p = projetos.find((x) => x.id === j.projeto);
-          if (!p) return '';
-          const principal = (p.links || []).find((l) => l.principal);
-          return `
-      <article class="jogo jogo--${i % 2 ? 'adulto' : 'jovem'} revelar" style="--i:${i}">
-        <span class="jogo__publico">${esc(j.publico)}</span>
-        ${p.midia?.poster ? `<a class="jogo__capa" href="${esc(principal?.url || '#')}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="${esc(p.midia.poster)}" alt="" loading="lazy"></a>` : ''}
-        <h3 class="jogo__titulo">${esc(p.titulo)}</h3>
-        <p class="jogo__chamada">${esc(p.chamada || '')}</p>
-        <p class="jogo__para"><span>Para quem</span>${esc(j.paraQuem)}</p>
-        <ul class="jogo__destaques">${j.destaques.map((d) => `<li>${esc(d)}</li>`).join('')}</ul>
-        <div class="jogo__acoes">
-          ${(p.links || []).map((l) => `<a class="botao ${l.principal ? 'botao--cheio' : 'botao--linha'}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.rotulo)} ↗</a>`).join('')}
-        </div>
-      </article>`;
-        })
-        .join('')}
-    </div>`;
 }
 
 const temCanal = () => Boolean(contato.agenda || contato.whatsapp || contato.email);
@@ -332,7 +306,6 @@ const alvos = {
   servicos: renderServicos,
   equipe: renderEquipe,
   projetos: renderProjetos,
-  jogos: renderJogos,
   canais: renderCanais,
 };
 $$('[data-render]').forEach((el) => alvos[el.dataset.render]?.(el));
