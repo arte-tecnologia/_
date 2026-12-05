@@ -1,5 +1,5 @@
 /* Arte & Tecnologia · monta as seções a partir de js/dados.js e liga as interações. */
-import { site, contato, servicos, equipe, projetos, rpg, rotulosAtributos } from './dados.js';
+import { site, contato, servicos, equipe, projetos, rpg, rotulosAtributos } from './dados.js?v=20261205b';
 import { iniciarCampo } from './campo.js';
 import { iniciarHolograma } from './holograma.js';
 
@@ -322,6 +322,7 @@ function ligarRevelar() {
 function ligarCursor() {
   if (!ponteiroFino || movimentoReduzido) return;
   const c = $('.cursor');
+  document.documentElement.classList.add('sem-ponteiro');
   let x = innerWidth / 2, y = innerHeight / 2, cx = x, cy = y;
   addEventListener('pointermove', (e) => { x = e.clientX; y = e.clientY; c.classList.add('vivo'); }, { passive: true });
   document.addEventListener('pointerover', (e) => {
@@ -329,7 +330,7 @@ function ligarCursor() {
   });
   document.addEventListener('pointerleave', () => c.classList.remove('vivo'));
   (function loop() {
-    cx += (x - cx) * 0.2; cy += (y - cy) * 0.2;
+    cx += (x - cx) * 0.35; cy += (y - cy) * 0.35;
     c.style.transform = `translate3d(${cx}px, ${cy}px, 0)`;
     requestAnimationFrame(loop);
   })();
