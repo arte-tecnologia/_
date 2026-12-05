@@ -1,5 +1,5 @@
 /* Arte & Tecnologia · monta as seções a partir de js/dados.js e liga as interações. */
-import { site, contato, servicos, equipe, projetos, rpg, rotulosAtributos } from './dados.js?v=20261205b';
+import { site, contato, servicos, equipe, projetos, rpg, rotulosAtributos } from './dados.js?v=20261205c';
 import { iniciarCampo } from './campo.js';
 import { iniciarHolograma } from './holograma.js';
 
@@ -68,6 +68,7 @@ function renderProjetos(el) {
         <h3 class="vitrine__titulo">${esc(p.titulo)}</h3>
         <p class="vitrine__chamada">${esc(p.chamada)}</p>
         <p class="vitrine__desc">${esc(p.descricao)}</p>
+        ${p.valor ? `<p class="valor"><span>Valor agregado</span>${esc(p.valor)}</p>` : ''}
         <dl class="vitrine__func">
           ${(p.funcionalidades || []).map((f) => `<div><dt>${esc(f.rotulo)}</dt><dd>${esc(f.texto)}</dd></div>`).join('')}
         </dl>
@@ -114,12 +115,17 @@ function renderProjetos(el) {
     ${outros
       .map(
         (p) => `
-      <article class="cartao-projeto revelar">
-        ${p.midia?.poster ? `<img src="${esc(p.midia.poster)}" alt="" loading="lazy">` : ''}
+      <article class="cartao-projeto revelar" id="projeto-${esc(p.id)}">
+        ${p.midia?.poster ? `<img src="${esc(p.midia.poster)}" alt="Imagem de divulgação de ${esc(p.titulo)}" loading="lazy">` : ''}
         <span class="rotulo">${esc(p.numero || '')}</span>
         <h3>${esc(p.titulo)}</h3>
-        <p>${esc(p.chamada || p.descricao || '')}</p>
-        ${(p.links || []).map((l) => `<a class="botao botao--linha" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.rotulo)} ↗</a>`).join('')}
+        <p class="cartao-projeto__chamada">${esc(p.chamada || '')}</p>
+        ${p.descricao ? `<p>${esc(p.descricao)}</p>` : ''}
+        ${(p.tecnologias || []).length ? `<ul class="etiquetas" aria-label="Tecnologias">${p.tecnologias.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}
+        ${p.valor ? `<p class="valor"><span>Valor agregado</span>${esc(p.valor)}</p>` : ''}
+        <div class="cartao-projeto__acoes">
+          ${(p.links || []).map((l) => `<a class="botao ${l.principal ? 'botao--cheio' : 'botao--linha'}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.rotulo)} ↗</a>`).join('')}
+        </div>
       </article>`
       )
       .join('')}

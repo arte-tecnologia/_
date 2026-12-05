@@ -123,6 +123,8 @@ export const projetos = [
       { rotulo: '32 naves', texto: 'Vídeos de todas as Naves do Conhecimento, com mapa da cidade.' },
     ],
     tecnologias: ['PWA', 'Vosk (WebAssembly)', 'Silero VAD', 'Three.js', 'GLSL'],
+    valor:
+      'Leva as 32 Naves do Conhecimento para qualquer lugar com um celular e uma placa transparente: interação só por voz, acessível e sem depender de internet.',
     // Quem participou do projeto (só o nome, sem link)
     creditos: [{ papel: 'Participação', nome: 'Iara Magalhães B. Bartalini' }],
     comandos: ['nave cinco decola', 'nave mapa', 'nave doze decola', 'nave noventa e nove'],
@@ -139,17 +141,98 @@ export const projetos = [
       { rotulo: 'Ver o código', url: 'https://github.com/Projetos-EBAT/holograma-naves' },
     ],
   },
-  // Exemplo para o próximo projeto (remova o comentário e preencha):
-  // {
-  //   id: 'novo-projeto',
-  //   numero: '02',
-  //   titulo: 'Nome do projeto',
-  //   chamada: 'Uma frase curta.',
-  //   descricao: 'O que é e para quem é.',
-  //   tecnologias: ['...'],
-  //   midia: { poster: 'assets/projetos/novo-projeto/capa.jpg' },
-  //   links: [{ rotulo: 'Acessar', url: 'https://...', principal: true }],
-  // },
+  {
+    id: 'canivete-brasileiro',
+    numero: '02',
+    titulo: 'Canivete Brasileiro',
+    chamada: 'O jeitinho brasileiro de resolver problemas.',
+    descricao:
+      'Catálogo pessoal de 48 ferramentas e métodos de estratégia, produtividade, UX, ágil e qualidade, com busca por tags, favoritas e um diário de soluções.',
+    tecnologias: ['PWA offline', 'HTML, CSS e JS puros', 'IndexedDB', 'Service Worker', 'Web Share API'],
+    valor: 'Encontra em segundos a ferramenta certa para cada problema e guarda o que funcionou, mesmo sem internet.',
+    midia: { poster: 'assets/projetos/canivete-brasileiro/capa.jpg' },
+    links: [
+      { rotulo: 'Acessar', url: 'https://meusestudos.github.io/canivete-brasileiro/', principal: true },
+      { rotulo: 'Código', url: 'https://github.com/meusestudos/canivete-brasileiro' },
+    ],
+  },
+  {
+    id: 'diario-de-saude',
+    numero: '03',
+    titulo: 'Diário de Saúde',
+    chamada: 'Fale do seu dia. O app registra, cruza os dados e orienta hábitos.',
+    descricao:
+      'Você fala naturalmente, sem tocar na tela. A voz vira registros de alimentação, sintomas, humor, sono e atividades, cruzados com checks diários de cada condição monitorada.',
+    tecnologias: ['React 19', 'TypeScript', 'Whisper Base (Transformers.js)', 'Dexie / IndexedDB', 'PWA offline'],
+    valor: 'Acompanhamento de saúde por voz com privacidade total: a transcrição e os dados ficam só no aparelho.',
+    midia: { poster: 'assets/projetos/diario-de-saude/capa.jpg' },
+    links: [
+      { rotulo: 'Acessar', url: 'https://meusestudos.github.io/saude/', principal: true },
+      { rotulo: 'Código', url: 'https://github.com/meusestudos/saude' },
+    ],
+  },
+  {
+    id: 'rpg-linguagem-de-programas',
+    numero: '04',
+    titulo: 'RPG Linguagem de Programas',
+    chamada: 'Aprenda código resolvendo batalhas reais.',
+    descricao:
+      'RPG 3D low-poly em que Pyra (Python), Kaito (JavaScript/TypeScript) e Valkyrie Ferrum (Rust) enfrentam 14 batalhas com bugs de verdade em três mapas, guiados por um Mestre que adapta a dificuldade.',
+    tecnologias: ['Three.js', 'cannon-es', 'GSAP', 'Vite + PWA', 'jsPDF'],
+    valor: 'Arte-educação em programação para jovens e adultos, com perfil infantil, Diário de Bordo e certificado gerado offline.',
+    midia: { poster: 'assets/projetos/rpg-linguagem-de-programas/capa.jpg' },
+    links: [
+      { rotulo: 'Jogar', url: 'https://meusestudos.github.io/RPG-Linguagem-de-Programas/', principal: true },
+      { rotulo: 'Código', url: 'https://github.com/meusestudos/RPG-Linguagem-de-Programas' },
+    ],
+  },
+  {
+    id: 'rpg-cartas',
+    numero: '05',
+    titulo: 'Protocolo Produção: Arquitetos do Caos',
+    chamada: 'Monte seu squad de engenharia e mantenha o sistema no ar.',
+    descricao:
+      'RPG de cartas cyberpunk: escolha 12 de 48 cartas (linguagens, frameworks, infraestrutura e práticas) e atravesse 6 frentes de batalha, do MVP de 48 horas ao ecossistema global.',
+    tecnologias: ['PWA offline', 'HTML, CSS e JS puros', 'Canvas', 'localStorage + IndexedDB'],
+    valor: 'Ensina decisões reais de arquitetura de software pelas consequências em produção, com balanceamento verificado por um solucionador.',
+    midia: { poster: 'assets/projetos/rpg-cartas/capa.jpg' },
+    links: [
+      { rotulo: 'Jogar', url: 'https://meusestudos.github.io/RPG-Cartas/', principal: true },
+      { rotulo: 'Código', url: 'https://github.com/meusestudos/RPG-Cartas' },
+    ],
+  },
+  {
+    id: 'literadados',
+    numero: '06',
+    titulo: 'Literadados',
+    chamada: 'Engenharia, Ciência e Análise de Dados contadas pelos clássicos.',
+    descricao:
+      'Livro interativo em três volumes inspirados em Vinte Mil Léguas Submarinas, Alice no País das Maravilhas e O Pequeno Príncipe. Cada capítulo traz história, código real, uma arquitetura de produção e um desafio jogável.',
+    tecnologias: ['React 19', 'TypeScript', 'Tailwind CSS v4', 'Dexie / IndexedDB', 'PWA offline'],
+    valor: 'Une literatura e dados para tornar conceitos técnicos memoráveis, com progresso, anotações e Diário de Bordo exportável.',
+    midia: { poster: 'assets/projetos/literadados/capa.jpg' },
+    links: [
+      { rotulo: 'Ler', url: 'https://meusestudos.github.io/Literadados/', principal: true },
+      { rotulo: 'Código', url: 'https://github.com/meusestudos/Literadados' },
+    ],
+  },
+  {
+    id: 'modo-ave',
+    numero: '07',
+    titulo: 'Modo Ave',
+    chamada: 'Descubra qual ave habita em você.',
+    descricao:
+      'Quiz de personalidade com 81 espécies e relatório em tom de meme. No fim, o app cria uma arte que funde a sua selfie com a ave.',
+    tecnologias: ['WebGPU', 'ONNX Runtime Web', 'SD-Turbo', 'WebGL', 'PWA offline'],
+    valor: 'Diversão e descoberta da avifauna com IA generativa rodando no próprio aparelho, sem servidor e sem enviar fotos.',
+    midia: { poster: 'assets/projetos/modo-ave/capa.jpg' },
+    links: [
+      { rotulo: 'Acessar', url: 'https://meusestudos.github.io/Modo-Ave/', principal: true },
+      { rotulo: 'Código', url: 'https://github.com/meusestudos/Modo-Ave' },
+    ],
+  },
+  // Para incluir outro projeto, copie um dos itens acima, troque os textos e
+  // coloque a imagem de divulgação do próprio projeto em assets/projetos/<id>/.
 ];
 
 /* --------------------------------------------------------------------------

@@ -18,7 +18,7 @@ exemplo, segue em [Projetos-EBAT/holograma-naves](https://github.com/Projetos-EB
 | 1 | Apresentação | Manifesto e as três frentes: Criações, Compartilhamentos, Orientações |
 | 2 | Serviços | Consultorias, palestras e oficinas, com chamadas para contato e o passo a passo da contratação (sem preços) |
 | 3 | Quem sou | Marina Micas Jardim, que conduz sozinha a Arte & Tecnologia, com foto original e LinkedIn |
-| 4 | Projetos | Holograma Naves em destaque, com simulação da transição em cacos de luz, créditos de participação e espaço para os próximos |
+| 4 | Projetos | Holograma Naves em destaque (simulação dos cacos de luz e créditos), mais Canivete Brasileiro, Diário de Saúde, RPG Linguagem de Programas, Protocolo Produção, Literadados e Modo Ave, cada um com tecnologias, valor agregado e links |
 | 5 | Experiências em desenvolvimento | RPG das Linguagens de Programação: cartas dos personagens e uma prévia de batalha |
 | 6 | Contato | Botão para o LinkedIn de Marina Micas Jardim |
 
@@ -95,3 +95,4 @@ assets/projetos/      imagens de cada projeto
 
 - Fotografia da equipe: enviada pela própria profissional, usada sem alterações.
 - Quadros e prévias do Holograma Naves: extraídos do próprio projeto.
+- Capas dos demais projetos: imagens de divulgação oficiais de cada projeto (as mesmas das prévias de link), sem alterações além do redimensionamento.
