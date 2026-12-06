@@ -1,5 +1,5 @@
 /* Arte & Tecnologia · monta as seções a partir de js/dados.js e liga as interações. */
-import { site, contato, servicos, equipe, projetos } from './dados.js?v=20261205f';
+import { site, contato, servicos, equipe, projetos } from './dados.js?v=20261206a';
 import { iniciarCampo } from './campo.js';
 import { iniciarHolograma } from './holograma.js';
 
@@ -153,7 +153,9 @@ function renderCanais(el) {
   el.innerHTML = itens.join('');
 }
 
-/* ---------------- CTAs e formulário ---------------- */
+/* ---------------- Botões de chamada (CTAs) ---------------- */
+/* Todo elemento com data-cta leva à seção de contato. Se `contato.agenda` estiver
+   preenchido, os botões "reuniao" abrem o link de agendamento direto. */
 
 function ligarCtas() {
   document.addEventListener('click', (e) => {
@@ -309,7 +311,6 @@ const alvos = {
   canais: renderCanais,
 };
 $$('[data-render]').forEach((el) => alvos[el.dataset.render]?.(el));
-$$('[data-ano]').forEach((el) => (el.textContent = new Date().getFullYear()));
 document.documentElement.classList.add('js');
 if (!temCanal()) document.documentElement.classList.add('sem-canal');
 

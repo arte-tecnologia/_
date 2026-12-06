@@ -1,10 +1,12 @@
 /* ==========================================================================
    Arte & Tecnologia · conteúdo do portal
    --------------------------------------------------------------------------
-   Este é o ÚNICO arquivo que precisa ser editado para atualizar o site.
-   Para incluir um novo projeto, serviço ou profissional, copie um item da
-   lista correspondente, cole logo abaixo e troque os textos, imagens e links.
-   A interface (index.html, css/ e js/app.js) se monta sozinha a partir daqui.
+   Quase todo o conteúdo do site sai deste arquivo: serviços, quem sou,
+   projetos e contato. Para incluir um item, copie um da lista
+   correspondente, cole logo abaixo e troque os textos, imagens e links.
+   A interface (js/app.js) monta as seções sozinha a partir daqui.
+   Textos fixos (manifesto, títulos das seções, rodapé, meta tags) ficam no
+   index.html. Depois de editar, troque o número ?v= (ver README).
    ========================================================================== */
 
 export const site = {
@@ -17,9 +19,9 @@ export const site = {
 /* --------------------------------------------------------------------------
    CONTATO
    Canal atual: o LinkedIn de Marina Micas Jardim (lista `equipe`).
-   Com os campos abaixo vazios, a seção de contato mostra o LinkedIn de cada
-   profissional e os botões do site levam até ela.
-   Se um dia quiserem outro canal, basta preencher UM dos campos e todos os
+   Com os campos abaixo vazios, a seção de contato mostra o LinkedIn de quem
+   está na lista `equipe` e os botões do site levam até ela.
+   Se um dia quiser outro canal, basta preencher UM dos campos e todos os
    botões passam a usá-lo. Ordem de preferência: agenda → WhatsApp → e-mail.
    -------------------------------------------------------------------------- */
 export const contato = {
@@ -33,8 +35,10 @@ export const contato = {
 
 /* --------------------------------------------------------------------------
    SERVIÇOS
-   `dimensao` liga o serviço a uma das três frentes: Criações, Compartilhamentos, Orientações.
-   Sem preços: a contratação é sempre personalizada, em reunião remota.
+   `dimensao` é a etiqueta que liga o serviço a uma das três frentes:
+   Criações, Compartilhamentos, Orientações. `id` vira a âncora #servico-<id>.
+   `glifo` é o símbolo decorativo do cartão. Sem preços: a contratação é
+   sempre personalizada, em reunião remota.
    -------------------------------------------------------------------------- */
 export const servicos = [
   {
@@ -85,7 +89,7 @@ export const servicos = [
 ];
 
 /* --------------------------------------------------------------------------
-   EQUIPE
+   QUEM SOU (lista `equipe`)
    Marina Micas Jardim é a única dona e responsável por Arte & Tecnologia.
    Para apresentar outra pessoa no futuro, coloque a foto original em
    assets/equipe/ e adicione um item aqui.
@@ -103,7 +107,10 @@ export const equipe = [
 
 /* --------------------------------------------------------------------------
    PROJETOS
-   O primeiro item com `destaque: true` ganha a vitrine principal.
+   O item com `destaque: true` ganha a vitrine principal, com a simulação
+   do holograma (usa `funcionalidades`, `comandos`, `creditos` e
+   `midia.video`/`midia.quadros`). Os demais viram cartões com capa,
+   chamada, descrição, tecnologias, valor agregado e links.
    Os projetos continuam nos seus repositórios originais: aqui ficam só a
    apresentação e os links de acesso.
    -------------------------------------------------------------------------- */

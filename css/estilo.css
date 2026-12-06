@@ -270,7 +270,7 @@ a:hover .seta, button:hover .seta { transform: translate(4px, 0); }
 .contratar .botao { grid-column: 1 / -1; justify-self: start; }
 @media (max-width: 800px) { .contratar { grid-template-columns: 1fr; } }
 
-/* ---------- Equipe ---------- */
+/* ---------- Quem sou (classes .equipe / .pessoa) ---------- */
 .equipe__palco { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 0 clamp(16px, 3vw, 40px); max-width: 1300px; margin: 0 auto; }
 .pessoa { margin: 0; grid-column: span 5; position: relative; }
 .pessoa:nth-child(odd) { grid-column: 1 / span 5; }
@@ -410,7 +410,6 @@ a:hover .seta, button:hover .seta { transform: translate(4px, 0); }
 .cartao-projeto p { margin: 0 0 12px; color: var(--texto-2); }
 .cartao-projeto--vazio { border-style: dashed; background: transparent; justify-content: center; min-height: 240px; }
 
-/* ---------- RPG ---------- */
 /* ---------- Contato ---------- */
 .contato__grade { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(30px, 6vw, 90px); align-items: end; }
 @media (max-width: 900px) { .contato__grade { grid-template-columns: 1fr; } }
@@ -424,6 +423,8 @@ a:hover .seta, button:hover .seta { transform: translate(4px, 0); }
 /* ---------- Rodapé ---------- */
 .rodape { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px 30px; padding: 40px var(--margem) 50px; border-top: 1px solid var(--linha); color: var(--texto-2); font-size: 14px; }
 .rodape p { margin: 0; }
+.rodape__direitos a { color: var(--texto); text-decoration-color: var(--ambar); text-underline-offset: 4px; }
+.rodape__direitos a:hover { color: var(--ciano); }
 .rodape__lema { font: italic 400 26px var(--serif); color: var(--texto); }
 .rodape__topo { text-decoration: none; font-family: var(--mono); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; }
 .rodape__topo:hover { color: var(--ciano); }
