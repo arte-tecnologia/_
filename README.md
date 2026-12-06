@@ -248,6 +248,8 @@ sociais exigem endereços absolutos.
 
 ## Direitos autorais
 
-Todos os direitos reservados © [Marina Micas Jardim](https://www.linkedin.com/in/marinamicas/) 2026.
-Nenhuma parte deste repositório pode ser copiada, modificada, distribuída ou usada sem autorização prévia e por escrito.
-Veja o arquivo [LICENSE](LICENSE).
+## Licença
+
+**Portal Arte & Tecnologia:** Copyright © 2026 Marina Micas Jardim. Todos os direitos reservados. Veja o arquivo [LICENSE](./LICENSE) para detalhes.
+
+**Projetos listados:** cada projeto apresentado neste portal possui sua própria licença (aberta ou proprietária), especificada em seu respectivo repositório ou página.
